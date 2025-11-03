@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saurabh Patankar | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav>
+      <h1 class="logo">Saurabh<span>Patankar</span></h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-text" data-aos="fade-right">
+      <h2>Hi, I'm <span>Saurabh</span> 👋</h2>
+      <h3><span id="typed-text"></span></h3>
+      <p>A passionate developer focused on creating impactful digital experiences.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">Explore My Work</a>
+        <a href="assets/resume.pdf" download class="btn btn-outline">Download Resume</a>
+      </div>
+    </div>
+    <div class="hero-img" data-aos="fade-left">
+        <img src="assets/avatar.png" alt="Avatar of Saurabh" />
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <h2 data-aos="fade-up">About Me</h2>
+    <div class="about-content" data-aos="fade-up" data-aos-delay="100">
+      <p>
+        Hello! I'm Saurabh Patankar, a passionate Computer Science student who loves combining 
+        creativity with cutting-edge technology. Currently pursuing my B.Tech in Computer Science 
+        & Engineering, I'm dedicated to transforming innovative ideas into real-world solutions.
+      </p>
+      <p>
+        My passion lies in building intelligent, user-centric applications that make a meaningful 
+        impact. From AI-powered fitness platforms to real-time posture correction systems, I 
+        specialize in creating full-stack solutions that seamlessly integrate frontend elegance 
+        with backend robustness. I'm particularly fascinated by the intersection of artificial 
+        intelligence and practical applications, where technology meets everyday needs.
+      </p>
+      <p>
+        When I'm not coding, I enjoy exploring the latest trends in machine learning, contributing 
+        to open-source projects, and participating in hackathons. My goal is to build tools that 
+        make life simpler, smarter, and more accessible for everyone.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section dark">
+    <h2 data-aos="fade-up">Skills & Experience</h2>
+    <p class="skills-intro" data-aos="fade-up" data-aos-delay="50">
+      Over the years, I've built a diverse skill set spanning frontend development, backend architecture, 
+      and artificial intelligence. I enjoy working with modern technologies to create seamless user 
+      experiences and intelligent solutions. Below are the key areas where I specialize:
+    </p>
+    <div class="skills-grid">
+      <div class="skill-card" data-aos="zoom-in">
+        <div class="skill-icon">🎨</div>
+        <h3>Frontend Development</h3>
+        <p>React, HTML, CSS, JavaScript, Tailwind</p>
+        <p class="skill-desc">Creating responsive and interactive user interfaces with modern frameworks and libraries.</p>
+      </div>
+      <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+        <div class="skill-icon">⚙️</div>
+        <h3>Backend Development</h3>
+        <p>Node.js, Express.js, MongoDB</p>
+        <p class="skill-desc">Building scalable server-side applications and RESTful APIs with robust database management.</p>
+      </div>
+      <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+        <div class="skill-icon">🤖</div>
+        <h3>AI/ML</h3>
+        <p>Python, TensorFlow, MediaPipe</p>
+        <p class="skill-desc">Developing intelligent applications with machine learning models and computer vision.</p>
+      </div>
+      <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
+        <div class="skill-icon">🛠️</div>
+        <h3>Tools & Technologies</h3>
+        <p>Git, GitHub, VS Code, Postman</p>
+        <p class="skill-desc">Leveraging industry-standard tools for version control, development, and API testing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <h2 data-aos="fade-up">Personal Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card" data-aos="fade-up">
+        <div class="project-content">
+          <h3>FitNexa</h3>
+          <p class="project-description">AI-powered fitness app with payment gateway, pose detection, and user progress tracking.</p>
+          <div class="project-details">
+            <div class="project-features">
+              <h4>Features:</h4>
+              <ul>
+                <li>AI-powered pose detection for exercise form correction</li>
+                <li>Integrated payment gateway for subscription management</li>
+                <li>Real-time progress tracking and analytics dashboard</li>
+                <li>Personalized workout recommendations</li>
+              </ul>
+            </div>
+            <div class="project-challenges">
+              <h4>Challenges:</h4>
+              <p>Implemented real-time pose detection with low latency while maintaining accuracy. Integrated secure payment processing and designed scalable architecture for user data management.</p>
+            </div>
+            <div class="project-solution">
+              <h4>Solution:</h4>
+              <p>Used MediaPipe for efficient pose detection, Stripe API for payments, and MongoDB for scalable data storage. Implemented caching mechanisms for improved performance.</p>
+            </div>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">TensorFlow</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">Stripe API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Saurabh-patankar/FitNexa" target="_blank" class="btn small">View Source</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+    
+        <div class="project-content">
+          <h3>Heap Memory Management Simulator</h3>
+          <p class="project-description">Simulation of heap memory allocation using First Fit strategy with dynamic memory operations and visualization.</p>
+          <div class="project-details">
+            <div class="project-features">
+              <h4>Features:</h4>
+              <ul>
+                <li>First Fit strategy for process allocation</li>
+                <li>Automatic merging of adjacent free blocks</li>
+                <li>Custom linked list structure for heap blocks</li>
+                <li>Memory visualization and dynamic operations</li>
+              </ul>
+            </div>
+            <div class="project-challenges">
+              <h4>Challenges:</h4>
+              <p>Implementing efficient memory allocation algorithms while maintaining proper block tracking. Handling fragmentation and ensuring correct merging of adjacent free blocks.</p>
+            </div>
+            <div class="project-solution">
+              <h4>Solution:</h4>
+              <p>Designed custom linked list structure for heap blocks. Implemented First Fit allocation with automatic coalescing of free blocks. Created visualization to demonstrate OS memory management concepts.</p>
+            </div>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">C++</span>
+            <span class="tech-tag">Data Structures</span>
+            <span class="tech-tag">Algorithms</span>
+            <span class="tech-tag">OS Concepts</span>
+            <span class="tech-tag">Memory Management</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Saurabh-patankar/Heap-Management" target="_blank" class="btn small">View Source</a>
+          </div>
+        </div>
+      </div>
+      <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="project-content">
+          <h3>AI Based Medical Report Diagnosis Application</h3>
+          <p class="project-description">A full-stack medical diagnosis application with chatbot that processes medical reports through specialist AI agents and generates comprehensive diagnosis reports.</p>
+          <div class="project-details">
+            <div class="project-features">
+              <h4>Features:</h4>
+              <ul>
+                <li>React frontend for uploading medical reports and downloading diagnosis</li>
+                <li>FastAPI backend orchestrating specialist AI agent evaluations</li>
+                <li>Multi-agent coordination for multidisciplinary team diagnosis</li>
+                <li>Generates downloadable Word documents (.docx) with diagnosis</li>
+              </ul>
+            </div>
+            <div class="project-challenges">
+              <h4>Challenges:</h4>
+              <p>Coordinating multiple specialist AI agents for comprehensive diagnosis. Managing file uploads and generating professional Word documents. Ensuring seamless communication between React frontend and FastAPI backend.</p>
+            </div>
+            <div class="project-solution">
+              <h4>Solution:</h4>
+              <p>Built React frontend with Axios for file uploads. Developed FastAPI backend to orchestrate specialist agent evaluations. Integrated python-docx for professional document generation. Enabled CORS for secure frontend-backend communication.</p>
+            </div>
+          </div>
+          <div class="tech-tags">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">AI Agents</span>
+            <span class="tech-tag">python-docx</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Saurabh-patankar/Agentic-AI---HealthCare" target="_blank" class="btn small">View Source</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section dark">
+    <h2 data-aos="fade-up">Education</h2>
+    <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+      <h3>B.Tech in Computer Science & Engineering</h3>
+      <p>Visvesvaraya National Institute of Technology, Nagpur (2022 - 2026)</p>
+      <p><strong>Relevant Coursework:</strong> Web Development, Data Mining, Artificial Intelligence</p>
+    </div>
+  </section>
+
+  <!-- ===== AWARDS ===== -->
+  <section id="awards" class="section">
+    <h2 data-aos="fade-up">Awards & Recognition</h2>
+    <ul class="awards-list" data-aos="fade-up" data-aos-delay="100">
+      <li>🏆 Top Project Award - FitNexa (TechFest 2024)</li>
+      <li>🥇 Hackathon Winner - Tadoba wildlife 2025</li>
+      <li>🎓 Graphs Codecamp Algouniversity 2022</li>
+    </ul>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section dark">
+    <h2 data-aos="fade-up">Get In Touch</h2>
+    <p class="contact-intro" data-aos="fade-up" data-aos-delay="50">
+      Have a project in mind or want to collaborate? I'd love to hear from you! 
+      Feel free to reach out through the form below or connect with me on social media.
+    </p>
+    <div class="contact-container">
+      <div class="contact-info" data-aos="fade-right">
+        <h3>Contact Information</h3>
+        <div class="info-item">
+          <div class="info-icon">📧</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:saurabhpatankar5@gmail.com">saurabhpatankar5@gmail.com</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📱</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:+917030226977">+91 7030226977</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div>
+            <h4>Location</h4>
+            <p>Nagpur, Maharashtra, India</p>
+          </div>
+        </div>
+      </div>
+      <form id="contactForm" class="contact-form" data-aos="fade-left">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" required placeholder="Enter your name">
+          <span class="error-message"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" required placeholder="Enter your email">
+          <span class="error-message"></span>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required placeholder="What's this about?">
+          <span class="error-message"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project or inquiry..."></textarea>
+          <span class="error-message"></span>
+        </div>
+        <button type="submit" class="btn submit-btn">
+          <span class="btn-text">Send Message</span>
+          <span class="btn-loader" style="display: none;">Sending...</span>
+        </button>
+        <div class="form-message" id="formMessage"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-content">
+      <p>© 2025 Saurabh Patankar | All rights reserved</p>
+      <div class="footer-social">
+        <a href="https://github.com/Saurabh-patankar" target="_blank" class="social-link" aria-label="GitHub">
+          <span>🔗</span> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/saurabh-patankar-a36193209/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="social-link" aria-label="LinkedIn">
+          <span>💼</span> LinkedIn
+        </a>
+      </div>
+      <p class="footer-contact">
+        <a href="mailto:saurabhpatankar5@gmail.com">saurabhpatankar5@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+    <span>↑</span>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+</body>
+</html>
